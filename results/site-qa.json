@@ -1,0 +1,22 @@
+{
+  "state": "scoped_native_pass",
+  "conditions_checked": 96,
+  "filters_checked": 11,
+  "last_test_row_1797_accessible": true,
+  "next_disagreement": true,
+  "editable_pixel_click_and_keyboard_space": true,
+  "saved_export_exactly_matches_first_output": true,
+  "local_and_finite_replay_export_matches_saved_torch": true,
+  "finite_replay_16_steps_stops": true,
+  "skip_enter_focus_main": true,
+  "range_aria_value_text": "16 model calls",
+  "phone_document_width_390": 390,
+  "actual_missing_endpoint_404_hides_case_and_model": true,
+  "restored_endpoint_retry_recovers": true,
+  "manual_gaps": [
+    "spoken screen reader",
+    "exhaustive contrast",
+    "OS reduced-motion emulation",
+    "performance scoring"
+  ]
+}

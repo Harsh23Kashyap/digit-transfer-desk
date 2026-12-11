@@ -1,0 +1,7 @@
+# Digit Transfer Desk
+
+Dark evergreen instrument with ivory text, amber same-class traces, pale blue unrestricted traces and muted rose for label-conditioned control. Georgia display headline paired with local Trebuchet text. One asymmetric opening led by the actual semantic-pairing result and the cheaper exact inverse. No marketing claims or implied improvement without supervision.
+
+Main instrument: all1797actualheldoutimages,12models,8NFEs. Three pixel SVGs (rotatedsource,selectedlearnedoutput,exactinverse), trueclass/fixedclassifierverdicts and numeric errors. Three-seed-specific accuracy curves plus inverse reference, exact numeric table. Case prev/next, digit filter, next disagreement, source-bound JSONexport. Allcasesavailable; no silent outcome-based preview. Browserlocal8×8editableinput runsactualexportedmodel; clientdata separatefromstudyresults. Displayclippedpixels labelled; exportunalterednumbers. Finiteuser-triggered16-stepbrowserreplaywithPause/Reset;noautoplay/reducedmotionstaticfallback. Dataset/seed/modelweightsverifiedbyhashbeforeuse. Asyncraceguard;failureshideoldresults/retry. Progressivepaper/method/limitations. Stronginversebaselineandtrue-labelcontrolvisible.
+
+Nativeallconditions/filters/exports/error/phone390/keyboardbeforepublication. Browserinferencevalidated2304caseintegrations,notall1797browsercases. Savedscientificresultsall1797×96independentlyreplayed. NoVoiceOver/exhaustivecontrast/OSmotion/performanceclaimabsentevidence. AttributionMIT/CCBY4retained. Noemails.
