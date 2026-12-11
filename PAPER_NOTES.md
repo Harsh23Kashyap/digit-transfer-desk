@@ -1,0 +1,11 @@
+# Rectified flow reading notes
+
+Full 41-page foundational preprint read: Liu, Gong and Liu, Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow, arXiv2209.03003v1 (2022). This is not a claim that the final ICLR2023 version or all newer rectified-flow papers were read. The faculty homepage explicitly links this preprint and newer tutorial code. All1,818layoutlines read to EOF including proofs, appendices, image captions and experimental tables; images/plot traces not digitized.
+
+Equation1 regresses X1−X0 on the linear interpolation. The exact conditional expectation velocity preserves interpolation marginals under the paper's existence/uniqueness assumptions. Convex transport costs decrease for exact linear rectification. Reflow's best-iterate straightening bound is not a guarantee that every estimated reflow monotonically improves every empirical metric. In more than one dimension, straight transport need not minimize a chosen cost. A geometrically straight curve with nonconstant speed also need not be integrated exactly by one Euler step.
+
+The paper distinguishes estimation, discretization and transport errors and reports accumulation of approximation error under repeated reflow. Its toy kernel field uses a particular terminal-point-over-remaining-time estimator; it is not identical at finite bandwidth to every conditional displacement smoother. Neural experiments include substantially more training/compute than a laptop-scale diagnostic. Do not repeat its FID or recall values as new results.
+
+Candidate practical extension under investigation: a source-bound solver/semantic-preservation audit on actual small image data, where endpoint distribution quality, label identity and numerical error are measured separately. No experiment selected or frozen yet. Avoid asserting a new theorem or a universal improvement from an approximation.
+
+Official faculty source: https://www.cs.utexas.edu/~lqiang/. Graduate applicants are asked to indicate interest in their application/research statement and not email directly. No outreach planned. Original implementation linked by literature: https://github.com/gnobitab/RectifiedFlow. Faculty-linked maintained tutorial library: https://github.com/lqiang67/rectified-flow, acquisition in progress. No source runtime or training attempted yet.

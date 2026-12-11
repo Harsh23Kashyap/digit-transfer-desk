@@ -1,0 +1,25 @@
+{
+  "paper": "https://arxiv.org/abs/2209.03003v1",
+  "paper_sha256": "d81790cb6988ef480002adcc84000d4f44855b11fb868001fd53aad133bc3a74",
+  "upstream": "https://github.com/lqiang67/rectified-flow",
+  "pin": "14b4925ad90abdadaca1f7b5caba5555b84e810a",
+  "source_sha256": {
+    "models/toy_mlp.py": "05bb468002a3941658dcacf35ab77e1ea8acc2fe2354ec6b2b7289fb8611efb6",
+    "flow_components/loss_function.py": "e40a5250e650a6cdb725f592bf4a8ff91fca5637346af20276b1cec69a6a5c5b",
+    "samplers/euler_sampler.py": "58104b5099e1b98b9db71a0d4070c94ad047c964309e8ac06c3f3436f4a313df",
+    "rectified_flow.py": "5e3ee68f785a19b3c3b3bd8db55ed133d7595de5b6f621486b490229660ca193"
+  },
+  "dataset": "https://archive.ics.uci.edu/dataset/80/optical+recognition+of+handwritten+digits",
+  "dataset_doi": "10.24432/C50P49",
+  "dataset_license": "CC BY 4.0",
+  "data": {
+    "optdigits.tra": {
+      "rows": 3823,
+      "sha256": "e1b683cc211604fe8fd8c4417e6a69f31380e0c61d4af22e93cc21e9257ffedd"
+    },
+    "optdigits.tes": {
+      "rows": 1797,
+      "sha256": "6ebb3d2fee246a4e99363262ddf8a00a3c41bee6014c373ed9d9216ba7f651b8"
+    }
+  }
+}
