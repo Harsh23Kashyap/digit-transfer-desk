@@ -1,0 +1,8 @@
+{
+  "commit": "79b520ce5014e8701ea85b0d9016f53d3e6c8f64",
+  "started": 1797029232.703999,
+  "torch": "2.2.2",
+  "numpy": "1.26.4",
+  "device": "cpu",
+  "torch_threads": 1
+}

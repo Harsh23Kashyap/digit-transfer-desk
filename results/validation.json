@@ -1,0 +1,13 @@
+{
+  "state": "pass",
+  "models": 12,
+  "conditions": 96,
+  "test_images_per_condition": 1797,
+  "independent_numpy_integrations": 120,
+  "worst_euler_absolute_pixel_error": 2.221270105295936e-06,
+  "prediction_and_metric_checks_all_cases": true,
+  "model_hashes_and_aligned_training_streams": true,
+  "trace_rows_checked": 64,
+  "oracle_scope": "Independent float64 NumPy forward/Euler/Heun replay of all heldout cases, not retraining or exact ODE proof",
+  "weights_only_load": true
+}
