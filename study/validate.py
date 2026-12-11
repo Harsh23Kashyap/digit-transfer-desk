@@ -16,7 +16,7 @@ def main():
     for name,digest in manifest['files'].items():assert hashlib.sha256((folder/name).read_bytes()).hexdigest()==digest,name
     source_manifest=json.loads((ROOT/'SOURCE_MANIFEST.json').read_text());raw=[]
     for name,n in [('optdigits.tra',3823),('optdigits.tes',1797)]:
-        body=(ROOT/'sources'/name).read_bytes();assert hashlib.sha256(body).hexdigest()==source_manifest['data'][name]['sha256'];a=np.array([[int(x) for x in line.split(',')] for line in body.splitlines()]);assert a.shape==(n,65);raw.append(a)
+        body=(ROOT/'sources'/name).read_bytes();assert hashlib.sha256(body).hexdigest()==source_manifest['data'][name]['sha256'];a=np.array([[int(x) for x in line.split(b',')] for line in body.splitlines()]);assert a.shape==(n,65);raw.append(a)
     inputs=np.load(folder/'inputs.npz');truth=raw[1][:,64];target=raw[1][:,:64]/16.;start=rotate(target)
     close(inputs['target'],target,atol=0);close(inputs['source'],start,atol=0);assert np.array_equal(inputs['labels'],truth)
     expected_trace=sorted(range(1797),key=lambda i:hashlib.sha256(f'digit-flow-trace-v1:{i}'.encode()).digest())[:64];assert inputs['trace_rows'].tolist()==expected_trace
