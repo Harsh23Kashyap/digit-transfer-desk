@@ -1,0 +1,14 @@
+{
+  "state": "pass",
+  "checked_case_integrations": 2304,
+  "models": 12,
+  "nfe": [
+    1,
+    16,
+    128
+  ],
+  "hash_selected_rows_per_model": 64,
+  "worst_absolute_pixel_difference": 0.0000012622661060834872,
+  "all_checked_classifier_verdicts_equal": true,
+  "scope": "Browser Float64 module against saved Torch float32 endpoints; 64 preselected rows per model, not all heldout rows"
+}
