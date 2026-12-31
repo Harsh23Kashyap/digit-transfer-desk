@@ -1,12 +1,14 @@
 # Digit Transfer Desk
 
+[Open the interactive study](https://harsh23kashyap.github.io/digit-transfer-desk/)
+
 A real-data application audit of rectified-flow training, with a browser workbench that runs the saved models locally.
 
-**Finding:** on an authored90-degree rotation of actual UCI digits, same-class training pairs improve a fixed classifier's heldout accuracy from14.33% to84.42% at16Euler calls, averaged over four frozen seeds. Training labels add supervision. The known inverse rotation is pixel-exact, cheaper and reaches94.77% with the same imperfect classifier. The true-label-conditioned model is an information-rich control, not an unsupervised alternative. See [FINDINGS.md](FINDINGS.md).
+**Finding:** on an authored 90-degree rotation of actual UCI digits, same-class training pairs improve a fixed classifier's heldout accuracy from 14.33% to 84.42% at 16 Euler calls, averaged over four frozen seeds. Training labels add supervision. The known inverse rotation is pixel-exact, cheaper and reaches 94.77% with the same imperfect classifier. The true-label-conditioned model is an information-rich control, not an unsupervised alternative. See [FINDINGS.md](FINDINGS.md).
 
 ## Application
 
-All1797official test rows,12models and8saved call budgets are available. Source, learned output and exact inverse remain side by side. The local8×8editor runs actual exported neural weights; input stays in the browser. User input/results are exported separately from saved scientific cases. Display clipping does not change numeric outputs.
+All 1,797 official test rows, 12 models and eight saved call budgets are available. Source, learned output and exact inverse remain side by side. The local 8×8 editor runs actual exported neural weights; input stays in the browser. User input/results are exported separately from saved scientific cases. Display clipping does not change numeric outputs.
 
 ```sh
 python3 -m http.server 4424 --directory website
